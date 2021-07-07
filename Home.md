@@ -7,7 +7,7 @@
 ### Development
 [[ RIP ]]
 
-[[ qt ]]
+[[ Probe Basic]]
 
 ## Control hardware
 [[ VFD ]]
